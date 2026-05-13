@@ -12,6 +12,10 @@ class SeriesController extends Controller {
             'Breaking Baf'
         ];
 
-        return view('series.listar-series', ['series' => $series]);
+        return view('series.index', ['series' => $series]);
+    }
+
+    public function create(Request $request) {
+        return view('series.create');
     }
 }
