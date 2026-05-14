@@ -14,10 +14,7 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [SeriesController::class, 'index']);
 
-
-Route::get('/series', [SeriesController::class, 'index']);
-Route::get('/series/criar', [SeriesController::class, 'create']);
+Route::resource('series', SeriesController::class)
+    ->only(['index', 'create', 'store', 'destroy', 'update']);

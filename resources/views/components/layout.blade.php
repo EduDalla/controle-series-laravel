@@ -7,11 +7,13 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>{{ $title }}</title>
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+    <script src="{{ asset('js/main.js') }}"></script>
 </head>
 <body>
+<div class="container">
     <h1> {{ $title }}</h1>
 
-    {{ $slot }}
-
+        {{ $slot }}
+</div>
 </body>
 </html>

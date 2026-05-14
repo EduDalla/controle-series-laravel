@@ -1,6 +1,11 @@
 <x-layout title="Nova série">
-    <form action="" method="post">
-        <label for="nome">Nome:</label>
-        <input type="text" id="nome">
+    <form action="{{ route('series.store') }}" method="post">
+        @csrf
+        <div class="mb-3">
+            <label class="form-label" for="name">Nome:</label>
+            <input class="form-control" type="text" id="name" name="name">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Adicionar</button>
     </form>
 </x-layout>
