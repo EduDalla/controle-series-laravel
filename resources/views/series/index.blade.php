@@ -1,11 +1,12 @@
 <x-layout title="Séries - Controle de séries">
-    <a class="btn btn-dark mb-2" href='{{ route('series.create') }}'>Adicionar</a>
 
     @isset($mensagemSucesso)
-    <div class="alert alert-success">
-        {{ $mensagemSucesso }}
-    </div>
+        <div class="alert alert-success">
+            {{ $mensagemSucesso }}
+        </div>
     @endisset
+
+    <a class="btn btn-dark mb-2" href='{{ route('series.create') }}'>Adicionar</a>
 
     <ul class="list-group">
         @foreach($series as $serie)
